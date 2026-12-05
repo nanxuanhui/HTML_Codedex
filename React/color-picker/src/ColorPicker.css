@@ -1,0 +1,60 @@
+.color-picker {
+  width: 100%;
+  max-width: 520px;
+  padding: 40px;
+  background-color: #171717;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+.color-picker h1 {
+  color: white;
+  font-size: 36px;
+  margin: 0 0 30px;
+}
+
+.color-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.color-item {
+  aspect-ratio: 1 / 1;
+  border-radius: 12px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.color-item:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2);
+}
+
+.color-item.focused {
+  outline: 3px solid white;
+  outline-offset: 4px;
+}
+
+.color-code {
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+@media (max-width: 480px) {
+  .color-picker {
+    padding: 20px;
+  }
+
+  .color-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
